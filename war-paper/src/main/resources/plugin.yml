@@ -1,0 +1,28 @@
+name: WarIndustry
+version: '${version}'
+main: dev.warindustry.paper.WarIndustryPlugin
+api-version: '26.1.2'
+description: Военная промышленность и государства, 1990 год
+load: POSTWORLD
+
+commands:
+  war:
+    description: Основная команда WarIndustry
+    usage: /war help
+
+permissions:
+  warindustry.use:
+    description: Использование команды /war
+    default: true
+  warindustry.admin:
+    description: Все административные права WarIndustry
+    default: op
+    children:
+      warindustry.admin.reload: true
+      warindustry.admin.diagnostics: true
+  warindustry.admin.reload:
+    description: /war reload
+    default: op
+  warindustry.admin.diagnostics:
+    description: /war admin db, diag, audit
+    default: op

@@ -1,0 +1,7 @@
+# Интеграции с другими плагинами. Применяются командой /war reload.
+config-version: 1
+
+nuclear:
+  enabled: true
+  # Имя внешнего ядерного плагина точно как в /plugins.
+  plugin-name: ""

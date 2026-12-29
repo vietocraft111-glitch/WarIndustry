@@ -1,0 +1,25 @@
+# База данных. Изменения вступают в силу после перезапуска сервера.
+config-version: 1
+
+# SQLITE — для локальной проверки, POSTGRESQL — для рабочего сервера.
+type: SQLITE
+
+sqlite:
+  # Файл создаётся в папке plugins/WarIndustry.
+  file: "warindustry.db"
+
+postgresql:
+  host: "localhost"
+  port: 5432
+  database: "warindustry"
+  user: "warindustry"
+  # Пароль лучше передать переменной окружения WARINDUSTRY_DB_PASSWORD.
+  password: ""
+  # disable, allow, prefer, require, verify-ca или verify-full.
+  ssl-mode: "prefer"
+
+pool:
+  # Число соединений с PostgreSQL (1-50). Для SQLite всегда одно.
+  max-size: 10
+  # Сколько ждать свободное соединение, миллисекунды (250-60000).
+  connection-timeout-ms: 5000
